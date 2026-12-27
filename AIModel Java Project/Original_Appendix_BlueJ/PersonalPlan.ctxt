@@ -1,0 +1,14 @@
+#BlueJ class context
+comment0.target=PersonalPlan
+comment0.text=\r\n\ Write\ a\ description\ of\ class\ PersonalPlan\ here.\r\n\ PersonalPlan\ is\ the\ first\ sub-class\ to\ it's\ parent\ class\ i.e\ AIModel.\ It\ is\ used\ to\ display\ the\ AI\ system's\ personal\ usage\ plan.\r\n\ It\ showcases\ a\ promptUsage\ method\ with\ a\ monthly\ limit\ of\ 500\ prompts,\ and\ a\ method\ to\ buy\ more\ prompts\ if\ the\ user\ wants\ to.\r\n\ It\ has\ another\ attribute\ i.e\ avPrompts\ and\ it\ also\ makes\ use\ of\ its\ parent\ attributes.\r\n\ It\ also\ uses\ a\ token\ system\ with\ a\ token\ limit\ of\ 64,000.\r\n\ \r\n\ @author\ (Anubhav\ Panthi)\r\n\ @version\ (3/9/2026)\r\n
+comment1.params=modelName\ price\ parameterCount\ avTokens
+comment1.target=PersonalPlan(java.lang.String,\ double,\ long,\ int)
+comment2.params=
+comment2.target=int\ getAvTokens()
+comment3.params=tokens
+comment3.target=java.lang.String\ purchaseTokens(int)
+comment4.params=promptText
+comment4.target=java.lang.String\ promptUsage(java.lang.String)
+comment5.params=
+comment5.target=java.lang.String\ display()
+numComments=6

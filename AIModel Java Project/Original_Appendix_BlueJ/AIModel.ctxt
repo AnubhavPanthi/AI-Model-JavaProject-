@@ -1,0 +1,17 @@
+#BlueJ class context
+comment0.target=AIModel
+comment1.params=modelName\ price\ parameterCount
+comment1.target=AIModel(java.lang.String,\ double,\ long)
+comment2.params=
+comment2.target=java.lang.String\ getModelName()
+comment3.params=
+comment3.target=double\ getPrice()
+comment4.params=
+comment4.target=long\ getParameterCount()
+comment5.params=
+comment5.target=int\ getContextWindow()
+comment6.params=
+comment6.target=java.lang.String\ display()
+comment7.params=promptText
+comment7.target=int\ calculateTotalToken(java.lang.String)
+numComments=8

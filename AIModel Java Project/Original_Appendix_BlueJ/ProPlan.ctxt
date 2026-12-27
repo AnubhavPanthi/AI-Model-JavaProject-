@@ -1,0 +1,16 @@
+#BlueJ class context
+comment0.target=ProPlan
+comment0.text=\r\n\ Write\ a\ description\ of\ class\ ProPlan\ here.\r\n\ This\ is\ the\ second\ sub-class\ of\ the\ parent\ class\ i.e.\ AIModel.\r\n\ It\ makes\ use\ of\ its\ parent\ class\ attributes\ and\ a\ new\ attribute\ that\ lets\ it\ control\ team\ member\ slots.\r\n\ This\ class\ showcases\ a\ Pro\ Plan\ the\ user\ can\ upgrade\ to,\ which\ provides\ premium\ features\ like\ Teams\ and\ unlimited\ prompt\ usage.\r\n\ It\ also\ shares\ some\ of\ its\ features\ with\ Personal\ Plan\ like\ the\ token\ system.\r\n\ @author\ (Anubhav\ Panthi)\r\n\ @version\ (3/9/2026)\r\n
+comment1.params=modelName\ price\ parameterCount\ teamMemberSlots
+comment1.target=ProPlan(java.lang.String,\ double,\ long,\ int)
+comment2.params=
+comment2.target=int\ getTeamMemberSlots()
+comment3.params=memberName
+comment3.target=java.lang.String\ addMember(java.lang.String)
+comment4.params=memberName
+comment4.target=java.lang.String\ removeMember(java.lang.String)
+comment5.params=promptText
+comment5.target=java.lang.String\ promptUsage(java.lang.String)
+comment6.params=
+comment6.target=java.lang.String\ display()
+numComments=7
